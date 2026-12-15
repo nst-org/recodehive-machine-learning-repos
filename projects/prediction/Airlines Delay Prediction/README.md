@@ -70,7 +70,7 @@ Airlines-Delay-Prediction/
    ```
 
 ## Dataset
-The dataset used in this project is sourced from [source name or link]. It includes historical flight data with features such as departure time, arrival time, weather conditions, and other relevant factors.
+The dataset used in this project is the [Airlines Dataset to Predict a Delay on Kaggle](https://www.kaggle.com/datasets/jimschacko/airlines-dataset-to-predict-a-delay).
 
 ## Features
 - **Flight Information**: Airline, flight number, departure and arrival airports, scheduled departure and arrival times.
