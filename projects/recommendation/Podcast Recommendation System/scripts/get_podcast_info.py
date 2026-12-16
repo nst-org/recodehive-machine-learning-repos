@@ -4,6 +4,13 @@ import json
 
 
 def convert_si_to_number(x):
+    """Convert abbreviated counts into integers.
+
+    Examples:
+        "1.5K" becomes 1500.
+        "2M" becomes 2000000.
+        "1B" becomes 1000000000.
+    """
     total_stars = 0
     if 'K' in x:
         if len(x) > 1:
