@@ -76,3 +76,12 @@ To deploy the app on Streamlit Cloud:
 ## Contributing
 
 Contributions are welcome! Please open an issue or submit a pull request for any changes.
+
+## Dataset Information
+
+The project uses a dataset stored in `spam.csv`. It contains text messages labeled as either:
+
+- **Spam (1):** Unwanted or spam messages.
+- **Ham (0):** Legitimate messages.
+
+The model uses these labels to learn how to distinguish spam messages from legitimate ones.
