@@ -33,7 +33,7 @@ def load_img(fn, size=(256,176)):
   img = Image.open(fn).convert("RGB")
   img = to_tensor(img)
   img = F.interpolate(img[None], size,mode='bilinear')[0]
-  return img*2-1 # img in range [0,1]
+  return img*2-1 # rescale from [0,1] (from to_tensor) to [-1,1]
 
 def load_iuv(fn, size=(256,176)):
   """
